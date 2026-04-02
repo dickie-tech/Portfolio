@@ -1,0 +1,96 @@
+You are a professional front-end developer.
+
+Create a modern, responsive personal portfolio website using only:
+- HTML
+- CSS
+- Vanilla JavaScript
+
+Do NOT use any frameworks (no React, Bootstrap, Tailwind, etc.).
+
+Project Structure:
+- index.html
+- style.css
+- script.js
+
+User Details:
+- Name: Dickson Muriithi
+- Title: Software Developer
+- Bio: A passionate Software Developer with an eye for design and a drive for building efficient, scalable applications. My journey in web development started in 2024 when I built my first simple website, and since then my passion has grown. I enjoy building user-friendly applications and solving real-world problems through code.
+
+Sections Required:
+
+1. Navigation Bar
+- Fixed at the top
+- Contains links: Home, About, Projects, Contact
+- Smooth scrolling when clicked
+- Add a mobile hamburger menu
+
+2. Hero Section
+- Full screen height
+- Display name, title, short intro
+- Call-to-action button: "View My Work"
+- Add a subtle animation (fade-in or slide-in)
+
+3. About Section
+- Full bio text
+- Skills displayed as styled cards or badges:
+  HTML, CSS, JavaScript, Node.js, Firebase
+
+4. Projects Section
+Include 3 projects:
+- Car Sales Management System
+- Agriculture/Livestock App
+- Chatbot Project
+
+Each project should have:
+- Title
+- Short description
+- Styled card layout
+- Hover effect
+- Placeholder buttons: "View Project" and "GitHub"
+
+5. Contact Section
+- Form with Name, Email, Message fields
+- Styled nicely
+- No backend required, just UI
+
+6. Footer
+- Simple and clean
+- Include name and year
+
+Design Requirements:
+- Use a modern and professional UI design
+- Dark theme by default
+- Add a toggle button to switch between dark and light mode using JavaScript
+- Use CSS Flexbox/Grid for layout
+- Add smooth transitions and hover effects
+- Make the design visually appealing (like a real developer portfolio)
+
+Responsiveness:
+- Fully responsive for mobile, tablet, and desktop
+- Use media queries
+- Include hamburger menu for small screens
+
+JavaScript Features:
+- Dark/light mode toggle
+- Mobile menu toggle
+- Smooth scrolling behavior
+
+Styling:
+- Use consistent spacing, padding, and typography
+- Use a modern color palette (dark background + accent color like green or blue)
+- Add shadows and rounded corners
+
+Code Quality:
+- Use semantic HTML
+- Write clean and well-organized code
+- Add comments where necessary
+
+Output Format:
+- Provide all 3 files separately:
+  1. index.html
+  2. style.css
+  3. script.js
+
+Make the final result look like a high-quality professional developer portfolio, not a basic student project.
+Focus on UI/UX and visual polish.
